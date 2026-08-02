@@ -1,0 +1,117 @@
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 15px;
+}
+
+
+/* =======================
+         MAIN BAR
+======================= */
+
+window#waybar {
+    background: transparent;
+    color: #e9d5ff;
+}
+
+
+/* =======================
+      WAYBAR BLOCKS
+======================= */
+
+.modules-left,
+.modules-center,
+.modules-right {
+
+    background: rgba(10, 8, 18, 0.85);
+
+    border: 1px solid rgba(168, 85, 247, 0.35);
+
+    border-radius: 12px;
+
+    padding: 0 8px;
+}
+
+
+/* Spacing of blocks at the ends */
+
+.modules-left {
+    margin-left: 8px;
+}
+
+
+.modules-right {
+    margin-right: 8px;
+}
+
+
+
+/* =======================
+   WORKSPACES
+======================= */
+
+#workspaces {
+    padding: 0;
+    margin: 0;
+}
+
+
+#workspaces button {
+    color: #a855f7;
+
+    min-height: 0;
+
+    padding: 0 1px;
+    margin: 0 5px;
+
+    border-radius: 6px;
+}
+
+
+#workspaces button.active {
+    background: #b026ff;
+
+    color: #0a0812;
+
+    padding: 0 1px;
+
+    border-radius: 30px;
+}
+
+
+#workspaces button:hover {
+
+    margin: 1px;
+
+    background: rgba(168, 85, 247, 0.25);
+
+    color: #e9d5ff;
+}
+
+
+
+/* =======================
+   MODULES
+======================= */
+
+#clock,
+#pulseaudio,
+#cpu,
+#custom-gpu,
+#network,
+#battery,
+#memory,
+#disk {
+
+    padding: 0 6px;
+}
+
+
+
+/* =======================
+   POWER
+======================= */
+
+#custom-power {
+
+    margin-right: 6px;
+}

@@ -1,0 +1,149 @@
+{
+    "layer": "top",
+    "position": "top",
+
+    "height":25,
+
+    "margin-top": 1,
+    "margin-left": 10,
+    "margin-right": 10,
+
+
+    "modules-left": [
+        "custom/tun0",
+        "hyprland/workspaces"
+    ],
+
+
+    "modules-center": [
+        "clock"
+    ],
+
+
+    "modules-right": [
+        "battery",
+        "pulseaudio",
+        "cpu",
+        "custom/gpu",
+        "memory",
+        "disk",
+        "network",
+        "custom/power"
+    ],
+
+
+
+//    "custom/tun0": {
+//        "exec": "~/.config/waybar/scripts/tun0.sh",
+//        "interval": 5,
+//        "format": "{}",
+//        "tooltip": false
+//    },
+
+
+    "hyprland/workspaces": {
+        "format": "{id}",
+        "show-empty-workspaces": false,
+        "sort-by-number": true,
+        
+        "format-icons": {
+            "active": "●",
+            "default": "○"
+        }
+    },
+
+
+
+    "clock": {
+        "format": "{:%H:%M}",
+        "tooltip-format": "<tt><small>{calendar}</small></tt>",
+        "calendar": {
+            "mode"          : "month",
+            "mode-mon-col"  : 3,
+            "weeks-pos"     : "left",
+            "on-scroll"     : 1,
+            "format": {
+                "months":     "<span color='#ffead3'><b>{}</b></span>",
+                "weekdays":   "<span color='#ffcc66'><b>{}</b></span>",
+                "today":      "<span color='#ff6666'><b><u>{}</u></b></span>"
+            }
+        },
+        "actions": {
+            "on-click-right": "mode"
+        }
+    },
+
+
+
+    "battery": {
+        "format": "{icon} {capacity}%",
+    
+        "format-charging": "󰂄 {capacity}%",
+        "format-plugged": "󰚥 {capacity}%",
+    
+        "format-icons": {
+            "default": [
+                "󰂎",
+                "󰁺",
+                "󰁻",
+                "󰁼",
+                "󰁽",
+                "󰁾",
+                "󰁿",
+                "󰂀",
+                "󰂁",
+                "󰂂",
+                "󰁹"
+            ]
+        },
+    
+        "states": {
+            "warning": 30,
+            "critical": 15
+        }
+    },
+
+
+    "pulseaudio": {
+        "format": " {volume}%"
+    },
+
+
+     "cpu": {
+         "format": "󰍛 CPU {usage}%",
+         "interval": 2,
+         "tooltip": true
+    },
+
+    "custom/gpu": {
+        "exec": "~/.config/waybar/scripts/gpu.sh",
+        "format": "󰢮 GPU {}",
+        "interval": 2,
+        "tooltip": true
+    },
+
+
+    "memory": {
+        "interval": 5,
+        "format": "󰍛 RAM {percentage}%"
+    },
+
+
+    "disk": {
+        "interval": 30,
+        "format": "󰋊 {percentage_used}%"
+    },
+
+
+    "network": {
+        "format-wifi": " {essid}",
+        "format-ethernet": "󰈀 {ipaddr}",
+        "format-disconnected": "󰤮"
+    },
+
+
+    "custom/power": {
+        "format": "⏻",
+        "on-click": "hyprshutdown"
+    }
+}
