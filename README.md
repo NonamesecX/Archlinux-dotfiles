@@ -45,6 +45,14 @@ For example:
 - Some Hyprland keybindings use placeholder paths and should be updated before enabling them.
 - The Waybar GPU module currently uses `nvidia-smi`, which is only available when using the proprietary NVIDIA drivers. On systems with AMD or Intel graphics, Waybar will still work normally, but the GPU utilization module should be replaced or disabled.
 
+-------------------
+
+## Notes
+
+This setup uses the **Lua configuration format (`hyprland.lua`)** instead of the traditional `hyprland.conf`.
+
+If your system uses the legacy `.conf` format, you may need to manually translate or adapt some configuration options.
+
 ------------------- 
 
 ## Goal
