@@ -2,11 +2,11 @@
 
 ### Install all packages
 
-Update the system and install all explicitly installed packages listed in `packages.txt`:
+Update the system and install all explicitly installed packages listed in `pacman.txt`:
 
 ```bash
 sudo pacman -Syu
-sudo pacman -S --needed - < packages.txt
+sudo pacman -S --needed - < pacman.txt
 ```
 
 **Note:** Packages from the AUR or other foreign sources must be installed separately using an AUR helper such as `yay` or `paru`. Make sure the required repositories and helpers are configured before installation.
