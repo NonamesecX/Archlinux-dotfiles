@@ -1,0 +1,69 @@
+@import "wallust-colors.css";
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 15px;
+}
+
+window#waybar {
+    background: transparent;
+    color: @wall_fg;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: alpha(@wall_bg, 0.85);
+    border: 1px solid alpha(@wall_color1, 0.35);
+    border-radius: 12px;
+    padding: 0 8px;
+}
+
+.modules-left {
+    margin-left: 8px;
+}
+
+.modules-right {
+    margin-right: 8px;
+}
+
+#workspaces {
+    padding: 0;
+    margin: 0;
+}
+
+#workspaces button {
+    color: @wall_color1;
+    min-height: 0;
+    padding: 0 1px;
+    margin: 0 5px;
+    border-radius: 6px;
+}
+
+#workspaces button.active {
+    background: @wall_color1;
+    color: @wall_bg;
+    padding: 0 1px;
+    border-radius: 30px;
+}
+
+#workspaces button:hover {
+    margin: 1px;
+    background: alpha(@wall_color1, 0.25);
+    color: @wall_fg;
+}
+
+#clock,
+#pulseaudio,
+#cpu,
+#custom-gpu,
+#network,
+#battery,
+#memory,
+#disk {
+    padding: 0 6px;
+}
+
+#custom-power {
+    margin-right: 6px;
+}

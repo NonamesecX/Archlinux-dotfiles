@@ -53,6 +53,12 @@ This setup uses the **Lua configuration format (`hyprland.lua`)** instead of the
 
 If your system uses the legacy `.conf` format, you may need to manually translate or adapt some configuration options.
 
+---
+
+## Wallpaper Directory
+
+Hyprland uses `~/Wallpapers` as the default directory for wallpapers. Make sure this directory exists and contains the images referenced by the configuration.
+
 ------------------- 
 
 ## Goal

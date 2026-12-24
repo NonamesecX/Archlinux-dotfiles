@@ -1,0 +1,28 @@
+# ===== CRIMSON COMMAND COLORS =====
+
+# Comandos em geral
+ble-face syntax_command='fg=#FFD18A,bold'
+
+# Comandos externos: sudo, micro, pacman, yay...
+ble-face command_file='fg=#FFD18A,bold'
+
+# Comandos internos do Bash
+ble-face command_builtin='fg=#FFD18A,bold'
+ble-face command_builtin_dot='fg=#FFD18A,bold'
+
+# Aliases e funções
+ble-face command_alias='fg=#FFD18A,bold'
+ble-face command_function='fg=#FFD18A,bold'
+
+# Opções: -Syu, -Rns, etc.
+ble-face argument_option='fg=#FFB86C,bold'
+
+# Argumentos e texto normal
+ble-face syntax_default='fg=#FFF1E6'
+
+# Texto entre aspas
+ble-face syntax_quoted='fg=#FFF1E6'
+ble-face syntax_quotation='fg=#FF9A91,bold'
+
+# Variáveis
+ble-face syntax_varname='fg=#FF9A91'
